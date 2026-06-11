@@ -1,0 +1,6 @@
+C:\Users\305-10\Desktop\zd_3\классы_2.0\obj\Debug\классы_2.0.csproj.AssemblyReference.cache
+C:\Users\305-10\Desktop\zd_3\классы_2.0\obj\Debug\классы_2.0.csproj.CoreCompileInputs.cache
+C:\Users\305-10\Desktop\zd_3\классы_2.0\bin\Debug\классы_2.0.dll
+C:\Users\305-10\Desktop\zd_3\классы_2.0\bin\Debug\классы_2.0.pdb
+C:\Users\305-10\Desktop\zd_3\классы_2.0\obj\Debug\классы_2.0.dll
+C:\Users\305-10\Desktop\zd_3\классы_2.0\obj\Debug\классы_2.0.pdb
